@@ -32,3 +32,7 @@
 .case-facts dd{margin:0;color:#D5D8FF;font-size:16px;line-height:1.65}
 .svc-lead a{color:#7FAEFF;text-decoration:underline}
 .team-role{text-transform:none;letter-spacing:.01em;font-size:14px;line-height:1.5}
+/* smaller team photos (a little larger than passport size) */
+.team-card{text-align:center}
+.team-photo{width:200px;height:250px;aspect-ratio:auto;margin:30px auto 0;border-radius:12px}
+.team-body{padding:22px 26px 28px}
