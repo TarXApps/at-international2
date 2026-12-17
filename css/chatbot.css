@@ -41,3 +41,6 @@
 .atc-hp{position:absolute;left:-9999px}
 @media (max-width:575px){.atc-win{right:8px;left:8px;width:auto;bottom:88px;max-width:none;height:calc(100vh - 110px);border-radius:18px}.atc-launch{right:14px;bottom:14px;width:56px;height:56px}.atc-nudge{display:none}}
 @media (prefers-reduced-motion:reduce){.atc-open .atc-win,.atc-typing i{animation:none}.atc-body{scroll-behavior:auto}}
+/* keep the scroll-to-top button clear of the chat bubble */
+.scroll-to-top{right:30px!important;bottom:96px!important;width:44px!important;height:44px!important;line-height:44px!important}
+@media (max-width:575px){.scroll-to-top{right:20px!important;bottom:82px!important}}
