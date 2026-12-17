@@ -219,10 +219,10 @@ $at_has_testimonials = count($at_testimonials) > 0;
 		</div>
 	</div>
 </section><section class="stats-strip"><div class="auto-container"><div class="stats-grid">
-	<div class="stat"><b>20+</b><span>Projects delivered</span></div>
-	<div class="stat"><b>4+</b><span>Years of experience</span></div>
+	<div class="stat"><b>7</b><span>Projects in our portfolio</span></div>
+	<div class="stat"><b>6</b><span>Products of our own</span></div>
 	<div class="stat"><b>3</b><span>Countries served</span></div>
-	<div class="stat"><b>98%</b><span>Client satisfaction</span></div>
+	<div class="stat"><b>2025</b><span>Year founded</span></div>
 </div></div></section><section id="about" class="about-section-app-4">
 	<div class="auto-container"><div class="row">
 		<div class="content-column col-xl-6 col-lg-7 col-md-12 col-sm-12 wow fadeInRight" data-wow-delay="600ms"><div class="inner-column">
@@ -244,8 +244,8 @@ $at_has_testimonials = count($at_testimonials) > 0;
 </section><section class="about-section-app-4 pt-0">
 	<div class="auto-container"><div class="row">
 		<div class="content-column col-xl-6 col-lg-7 col-md-12 col-sm-12 order-2 wow fadeInRight" data-wow-delay="600ms"><div class="inner-column">
-			<div class="sec-title"><div class="eyebrow">Srinagar, Kashmir &middot; Serving 3 countries</div><h2 class="text-white mt-title">Your idea, delivered by one team</h2>
-			<div class="text text-white">A.T International is a digital solutions company. We work with businesses worldwide to plan, design, build and grow their digital products.</div></div>
+			<div class="sec-title"><div class="eyebrow">Srinagar, Kashmir &middot; Serving the USA, Saudi Arabia and Oman</div><h2 class="text-white mt-title">Your idea, delivered by one team</h2>
+			<div class="text text-white">A.T International is a digital solutions company. We work with businesses in the USA, Saudi Arabia and Oman to plan, design, build and grow their digital products.</div></div>
 			<div class="content-box"><ul class="list-style-three">
 				<li>Websites designed to turn visitors into customers</li>
 				<li>Data-driven digital marketing to grow your online presence</li>
@@ -311,7 +311,7 @@ $at_has_testimonials = count($at_testimonials) > 0;
 		<div class="sec-title-app text-center mb-60"><h2 class="text-white">Frequently Asked <br> Questions</h2></div>
 		<div class="row justify-content-center"><div class="faq-column col-lg-8 col-md-12 col-sm-12">
 			<ul class="accordion-box-app accordion-box-app-4 wow fadeInRight">
-<li class="accordion block active-block"><div class="acc-btn border-0 active">What services does A.T International offer?<div class="icon fa fa-plus"></div></div><div class="acc-content current"><div class="content"><div class="text">Software development, mobile app development, digital marketing, cloud solutions, web design and IT consulting.</div></div></div></li><li class="accordion block"><div class="acc-btn border-0">Where are you based, and who do you work with?<div class="icon fa fa-plus"></div></div><div class="acc-content"><div class="content"><div class="text">We are based in Srinagar, Kashmir, India, and have delivered 20+ projects for companies in 3 countries.</div></div></div></li><li class="accordion block"><div class="acc-btn border-0">Do you build apps for both iOS and Android?<div class="icon fa fa-plus"></div></div><div class="acc-content"><div class="content"><div class="text">Yes, on request. We build native and cross-platform mobile apps for iOS and Android.</div></div></div></li><li class="accordion block"><div class="acc-btn border-0">How do I get started?<div class="icon fa fa-plus"></div></div><div class="acc-content"><div class="content"><div class="text">Request a free consultation using the form below, or call +91 60055 61058. Tell us about your idea and we will get back to you.</div></div></div></li>
+<li class="accordion block active-block"><div class="acc-btn border-0 active">What services does A.T International offer?<div class="icon fa fa-plus"></div></div><div class="acc-content current"><div class="content"><div class="text">Software development, mobile app development, digital marketing, cloud solutions, web design and IT consulting.</div></div></div></li><li class="accordion block"><div class="acc-btn border-0">Where are you based, and who do you work with?<div class="icon fa fa-plus"></div></div><div class="acc-content"><div class="content"><div class="text">We are based in Srinagar, Kashmir, India, and work with companies in the USA, Saudi Arabia and Oman.</div></div></div></li><li class="accordion block"><div class="acc-btn border-0">Do you build apps for both iOS and Android?<div class="icon fa fa-plus"></div></div><div class="acc-content"><div class="content"><div class="text">Yes, on request. We build native and cross-platform mobile apps for iOS and Android.</div></div></div></li><li class="accordion block"><div class="acc-btn border-0">How do I get started?<div class="icon fa fa-plus"></div></div><div class="acc-content"><div class="content"><div class="text">Request a free consultation using the form below, or call +91 60055 61058. Tell us about your idea and we will get back to you.</div></div></div></li>
 			</ul>
 		</div></div>
 	</div>
