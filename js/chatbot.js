@@ -8,10 +8,10 @@
       '<svg class="atc-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.3A8 8 0 1 1 21 12z"/><path d="M9 11h6M9 14h4"/></svg>'+
       '<svg class="atc-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>'+
     '<section class="atc-win" id="atcWin" role="dialog" aria-label="Chat with A.T International" aria-live="polite">'+
-      '<div class="atc-head"><span class="atc-av"><img src="images/favicon.png" alt=""></span><div><b>A.T International</b><small>Ask us anything</small></div><button class="atc-close" id="atcClose" aria-label="Close chat">&times;</button></div>'+
+      '<div class="atc-head"><span class="atc-av"><img src="/images/favicon.png" alt=""></span><div><b>A.T International</b><small>Ask us anything</small></div><button class="atc-close" id="atcClose" aria-label="Close chat">&times;</button></div>'+
       '<div class="atc-body" id="atcBody"></div>'+
       '<form class="atc-form" id="atcForm" autocomplete="off" novalidate><input id="atcIn" type="text" placeholder="Type your question..." aria-label="Your message" maxlength="500"><button type="submit" aria-label="Send"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg></button></form>'+
-      '<div class="atc-foot">Automated helper. Your details go to our team only. <a href="privacy-policy.html">Privacy</a></div>'+
+      '<div class="atc-foot">Automated helper. Your details go to our team only. <a href="/privacy-policy.html">Privacy</a></div>'+
     '</section>';
   document.body.appendChild(root);
 
@@ -28,7 +28,7 @@
     {k:/\b(cloud|aws|azure|google cloud|hosting|migration|infrastructure)\b/,a:'<b>Cloud Solutions:</b> scalable infrastructure and migration for AWS, Azure and Google Cloud. Available on request.',q:['Talk to our team','Our services']},
     {k:/\b(web ?design|website|web site|landing page|responsive|redesign)\b/,a:'<b>Web Design:</b> responsive websites designed to turn visitors into customers.',q:['See our work','Talk to our team']},
     {k:/\b(consult|it consulting|advice|guidance|technology)\b/,a:'<b>IT Consulting:</b> technology guidance to support your decisions and streamline operations.',q:['Talk to our team','Our services']},
-    {k:/\b(portfolio|work|projects?|examples?|clients?|case stud)/,a:'Here are some products we have designed and built:<br>&bull; <a href="https://www.smdsummit2026.in/" target="_blank" rel="noopener">SMD Summit 2026</a> (event website)<br>&bull; <a href="https://digitalfinds.live/" target="_blank" rel="noopener">DigitalFinds Store</a><br>&bull; <a href="https://shopyfair.in/" target="_blank" rel="noopener">ShopyFair</a> (e-commerce)<br>&bull; <a href="https://hiringbot.online/" target="_blank" rel="noopener">HiringBot</a> (AI resume tool)<br>&bull; <a href="https://mulchsoilgravel.online/" target="_blank" rel="noopener">Mulch &amp; Soil Calculator</a><br>More are in the <a href="#portfolio">Portfolio</a> section.',q:['Talk to our team','Our services']},
+    {k:/\b(portfolio|work|projects?|examples?|clients?|case stud)/,a:'Here are some products we have designed and built:<br>&bull; <a href="https://www.smdsummit2026.in/" target="_blank" rel="noopener">SMD Summit 2026</a> (event website)<br>&bull; <a href="https://digitalfinds.live/" target="_blank" rel="noopener">DigitalFinds Store</a><br>&bull; <a href="https://shopyfair.in/" target="_blank" rel="noopener">ShopyFair</a> (e-commerce)<br>&bull; <a href="https://hiringbot.online/" target="_blank" rel="noopener">HiringBot</a> (AI resume tool)<br>&bull; <a href="https://mulchsoilgravel.online/" target="_blank" rel="noopener">Mulch &amp; Soil Calculator</a><br>More are in the <a href="/#portfolio">Portfolio</a> section.',q:['Talk to our team','Our services']},
     {k:/\b(how (do|does|will)|process|steps?|work with|workflow|start|begin|get started|timeline)\b/,a:'It is four simple steps: <b>1. Idea</b> (you tell us what you need, we listen first), <b>2. Design</b> (we plan and design with you), <b>3. Build</b> (we code, test and refine), <b>4. Launch</b> (it goes live and we stay for support).',q:['Talk to our team','Pricing']},
     {k:/\b(price|pricing|cost|quote|quotation|budget|rate|charges?|how much|fee)\b/,a:'Every project is different, so we quote after understanding your needs. Share a few details and the team will get back to you with a quote.',q:['Talk to our team']},
     {k:/\b(where|location|address|based|office|india|kashmir|srinagar|country|countries)\b/,a:'We are based in <b>Srinagar, Kashmir, India</b> and work with businesses in the <b>USA, Saudi Arabia and Oman</b>.',q:['Contact details','Talk to our team']},
@@ -71,7 +71,7 @@
         else add('Sorry, the message could not be sent. Please email <a href="mailto:info@atinternational.online">info@atinternational.online</a> or call <a href="tel:+916005561058">+91 60055 61058</a>.','atc-bot');
         qr(['Our services','Portfolio']);
       };
-      fetch('chat.php',{method:'POST',body:fd}).then(function(r){return r.json()}).then(function(j){done(!!(j&&j.ok))}).catch(function(){done(false)});
+      fetch("/chat.php",{method:'POST',body:fd}).then(function(r){return r.json()}).then(function(j){done(!!(j&&j.ok))}).catch(function(){done(false)});
     }
   }
   function say(text){

@@ -1,0 +1,18 @@
+/* Service pages (web design, software development, digital marketing) */
+.svc-hero{padding:190px 0 70px;text-align:center}
+.svc-hero .eyebrow{margin-bottom:20px}
+.svc-hero h1{font-family:"Outfit",sans-serif;font-weight:700;font-size:clamp(32px,4.4vw,60px);line-height:1.1;letter-spacing:-.02em;color:#fff;max-width:900px;margin:0 auto 20px}
+.svc-lead{max-width:720px;margin:0 auto 32px;font-size:19px;line-height:1.65;color:#D5D8FF}
+.svc-actions{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.svc-actions .btn-style-two{background:transparent;border:1px solid var(--rv-line);color:#fff}
+.svc-actions .btn-style-two .btn-title{color:#fff}
+.svc-crumbs{font-size:14px;color:#A9C2E8;margin-bottom:26px}
+.svc-crumbs a{color:#C9D8F5}.svc-crumbs a:hover{color:#fff}.svc-crumbs span{margin:0 6px;opacity:.7}
+.svc-sec{padding-bottom:30px}
+.svc-sec .country-block-three{margin-bottom:24px}
+.svc-sec .country-block-three .inner-box{height:100%}
+.svc-num{font-family:"Outfit",sans-serif;font-weight:700;font-size:15px;letter-spacing:.12em;color:#7FAEFF;margin-bottom:14px;display:block}
+.svc-sec .row.justify-content-center .port-card{display:block}
+@media (max-width:767px){.svc-hero{padding:130px 0 50px}}
+@media (min-width:992px){.svc-sec .row>.country-block-three.col-lg-3{flex:0 0 25%;max-width:25%}.svc-sec .row>.country-block-three.col-lg-6{flex:0 0 50%;max-width:50%}}
+@media (min-width:768px) and (max-width:991px){.svc-sec .row>.country-block-three.col-lg-6{flex:0 0 50%;max-width:50%}}

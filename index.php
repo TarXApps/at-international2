@@ -261,16 +261,16 @@ $at_has_testimonials = count($at_testimonials) > 0;
 		<div class="text text-white">Everything you need to take an idea online, from the first design to the cloud it runs on.</div></div>
 		<div class="row">
 <div class="country-block-three col-lg-6 col-md-6 col-sm-12"><div class="inner-box"><div class="content">
-<div class="flag"><a href="#enquiry" aria-hidden="true" tabindex="-1"><i class="icon flaticon-business-062-diagram"></i></a></div>
-<h3 class="title"><a href="#enquiry">Software Development</a></h3><div class="text">Custom web applications and enterprise systems built around how your business works.</div></div></div></div><div class="country-block-three col-lg-6 col-md-6 col-sm-12"><div class="inner-box"><div class="content">
+<div class="flag"><a href="/software-development/" aria-hidden="true" tabindex="-1"><i class="icon flaticon-business-062-diagram"></i></a></div>
+<h3 class="title"><a href="/software-development/">Software Development</a></h3><div class="text">Custom web applications and enterprise systems built around how your business works.</div></div></div></div><div class="country-block-three col-lg-6 col-md-6 col-sm-12"><div class="inner-box"><div class="content">
 <div class="flag"><a href="#enquiry" aria-hidden="true" tabindex="-1"><i class="icon flaticon-business-038-telephone"></i></a></div>
 <h3 class="title"><a href="#enquiry">Mobile App Development</a> <span class="on-request">On request</span></h3><div class="text">Native and cross-platform apps for iOS and Android.</div></div></div></div><div class="country-block-three col-lg-6 col-md-6 col-sm-12"><div class="inner-box"><div class="content">
-<div class="flag"><a href="#enquiry" aria-hidden="true" tabindex="-1"><i class="icon flaticon-business-032-megaphone"></i></a></div>
-<h3 class="title"><a href="#enquiry">Digital Marketing</a></h3><div class="text">Data-driven strategies to grow your online presence and engagement.</div></div></div></div><div class="country-block-three col-lg-6 col-md-6 col-sm-12"><div class="inner-box"><div class="content">
+<div class="flag"><a href="/digital-marketing/" aria-hidden="true" tabindex="-1"><i class="icon flaticon-business-032-megaphone"></i></a></div>
+<h3 class="title"><a href="/digital-marketing/">Digital Marketing</a></h3><div class="text">Data-driven strategies to grow your online presence and engagement.</div></div></div></div><div class="country-block-three col-lg-6 col-md-6 col-sm-12"><div class="inner-box"><div class="content">
 <div class="flag"><a href="#enquiry" aria-hidden="true" tabindex="-1"><i class="icon flaticon-business-016-world"></i></a></div>
 <h3 class="title"><a href="#enquiry">Cloud Solutions</a> <span class="on-request">On request</span></h3><div class="text">Scalable infrastructure and migration for AWS, Azure and Google Cloud.</div></div></div></div><div class="country-block-three col-lg-6 col-md-6 col-sm-12"><div class="inner-box"><div class="content">
-<div class="flag"><a href="#enquiry" aria-hidden="true" tabindex="-1"><i class="icon flaticon-business-026-pencil"></i></a></div>
-<h3 class="title"><a href="#enquiry">Web Design</a></h3><div class="text">Responsive websites designed to turn visitors into customers.</div></div></div></div><div class="country-block-three col-lg-6 col-md-6 col-sm-12"><div class="inner-box"><div class="content">
+<div class="flag"><a href="/web-design/" aria-hidden="true" tabindex="-1"><i class="icon flaticon-business-026-pencil"></i></a></div>
+<h3 class="title"><a href="/web-design/">Web Design</a></h3><div class="text">Responsive websites designed to turn visitors into customers.</div></div></div></div><div class="country-block-three col-lg-6 col-md-6 col-sm-12"><div class="inner-box"><div class="content">
 <div class="flag"><a href="#enquiry" aria-hidden="true" tabindex="-1"><i class="icon flaticon-business-036-idea"></i></a></div>
 <h3 class="title"><a href="#enquiry">IT Consulting</a></h3><div class="text">Technology guidance to support your decisions and streamline operations.</div></div></div></div>
 		</div>
