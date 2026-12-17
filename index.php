@@ -25,6 +25,8 @@ $at_has_testimonials = count($at_testimonials) > 0;
 <link href="css/brand.css" rel="stylesheet">
 <link href="css/hero-motion.css" rel="stylesheet">
 <link href="css/sections-motion.css" rel="stylesheet">
+<link href="css/revamp.css" rel="stylesheet">
+<link href="css/chatbot.css" rel="stylesheet">
 <script>if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("hm-pre");setTimeout(function(){document.documentElement.classList.remove("hm-pre")},6000)}</script>
 <meta name="description" content="A.T International builds custom software, mobile apps, cloud solutions and websites for businesses worldwide. Based in Srinagar, Kashmir, India.">
 
@@ -111,7 +113,7 @@ $at_has_testimonials = count($at_testimonials) > 0;
 				<div class="inner-container">
 					<!--Logo-->
 					<div class="logo">
-												<a href="index.php" title=""><img src="images/at-logo.png" alt="A.T International logo" title=""></a>
+												<a href="index.php" title=""><img src="images/at-logo-white.png" alt="A.T International logo" title=""></a>
 					</div>
 
 					<!--Right Col-->
@@ -354,6 +356,7 @@ $at_has_testimonials = count($at_testimonials) > 0;
 <script src="js/vendor/SplitText.min.js"></script>
 <script src="js/hero-motion.js"></script>
 <script src="js/sections-motion.js"></script>
+<script src="js/chatbot.js" defer></script>
 <script>
 (function(){
   var f=document.getElementById('contact-form'),s=document.getElementById('cf-status');
