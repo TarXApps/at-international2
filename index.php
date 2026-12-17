@@ -95,7 +95,7 @@ $at_has_testimonials = count($at_testimonials) > 0;
 					<nav class="nav main-menu">
 												<ul class="navigation onepage-nav">
     <li class="current"><a href="#home">Home</a></li>
-    <li><a href="#about">About</a></li>
+    <li><a href="/about/">About</a></li>
     <li><a href="#services">Services</a></li>
     <li><a href="#portfolio">Portfolio</a></li>
     <?php if ($at_has_testimonials) { ?><li><a href="#clients">Clients</a></li><?php } ?>
@@ -349,7 +349,7 @@ $at_has_testimonials = count($at_testimonials) > 0;
 				<div class="text">Innovating digital solutions for your business. Software, mobile apps, cloud, web design and digital marketing from Srinagar, Kashmir.</div>
 			</div></div>
 			<div class="footer-column col-xl-2 col-lg-4 col-md-6 col-sm-12"><div class="footer-widget"><h3 class="widget-title">Company</h3>
-				<ul class="user-links"><li><a href="#about">About Us</a></li><?php if ($at_has_testimonials) { ?><li><a href="#clients">Clients</a></li><?php } ?><li><a href="#faq">FAQ</a></li><li><a href="feedback.html">Share Feedback</a></li><li><a href="#enquiry">Contact</a></li><li><a href="privacy-policy.html">Privacy Policy</a></li></ul>
+				<ul class="user-links"><li><a href="/about/">About Us</a></li><?php if ($at_has_testimonials) { ?><li><a href="#clients">Clients</a></li><?php } ?><li><a href="#faq">FAQ</a></li><li><a href="feedback.html">Share Feedback</a></li><li><a href="#enquiry">Contact</a></li><li><a href="privacy-policy.html">Privacy Policy</a></li></ul>
 			</div></div>
 			<div class="footer-column col-xl-3 col-lg-4 col-md-6 col-sm-12"><div class="footer-widget"><h3 class="widget-title">Services</h3>
 				<ul class="user-links"><li><a href="#services">Software Development</a></li><li><a href="#services">Mobile App Development</a></li><li><a href="#services">Digital Marketing</a></li><li><a href="#services">Cloud Solutions</a></li><li><a href="#services">Web Design</a></li><li><a href="#services">IT Consulting</a></li></ul>
