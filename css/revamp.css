@@ -135,3 +135,4 @@ body,.page-wrapper,.bg_linear_full{background:var(--rv-bg)!important;background-
 .country-block-three .content .flag a i,.country-block-three .flag i{font-size:34px!important;line-height:1;width:auto!important;color:#7FAEFF;display:inline-block;transition:color .3s,transform .3s}
 .country-block-three:hover .content .flag a{transform:scale(1.15)}
 .country-block-three:hover .content .flag a i{color:#49FBDF}
+.ts-blt .title{font-size:20px;line-height:24px}

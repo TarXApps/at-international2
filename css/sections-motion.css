@@ -90,7 +90,7 @@
 .tl-body{padding-top:6px}
 .tl-num{font:700 12px/1 "Outfit","DM Sans",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#8E93FF;margin-bottom:6px}
 .tl-step.on .tl-num{color:#49FBDF}
-.tl-body h4{font-family:"Outfit",sans-serif;font-size:22px;line-height:1.2;color:#fff;margin:0 0 5px}
+.tl-body h3{font-family:"Outfit",sans-serif;font-size:22px;line-height:1.2;color:#fff;margin:0 0 5px}
 .tl-body p{margin:0;color:#DCDFFF;font-size:16px;line-height:1.55}
 /* step micro-animations (only after the step is reached, only while on screen) */
 .tl-live .tl-step.on .bulb-glow{animation:tlGlow 1.8s ease-in-out infinite}

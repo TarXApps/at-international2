@@ -12,7 +12,7 @@ function rv_page($title, $inner) {
        . '<link href="css/style-app4.css" rel="stylesheet"><link href="css/responsive.css" rel="stylesheet"><link href="css/brand.css" rel="stylesheet">'
        . '<link rel="icon" href="images/favicon.png"></head><body class="legal-page" style="background:#0A0330">'
        . '<div class="page-wrapper bg_linear_full"><header class="legal-header"><div class="auto-container legal-header-in">'
-       . '<a class="legal-logo" href="index.php"><img src="images/at-logo-white.png" alt="A.T International"></a>'
+       . '<a class="legal-logo" href="/"><img src="images/at-logo-white.png" alt="A.T International"></a>'
        . '<span class="rv-badge">Feedback review (private)</span></div></header>'
        . '<main class="legal-main"><div class="auto-container"><article class="legal-card">' . $inner
        . '</article></div></main></div></body></html>';

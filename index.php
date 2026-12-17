@@ -10,7 +10,7 @@ $at_has_testimonials = count($at_testimonials) > 0;
 <html  lang="en">
 <head>
 <meta charset="utf-8">
-<title>A.T International | Innovating Digital Solutions for Your Business</title>
+<title>Web &amp; Software Development in Srinagar | A.T International</title>
 
 <!-- Stylesheets -->
 <link href="css/bootstrap.min.css" rel="stylesheet">
@@ -28,7 +28,38 @@ $at_has_testimonials = count($at_testimonials) > 0;
 <link href="css/revamp.css" rel="stylesheet">
 <link href="css/chatbot.css" rel="stylesheet">
 <script>if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("hm-pre");setTimeout(function(){document.documentElement.classList.remove("hm-pre")},6000)}</script>
-<meta name="description" content="A.T International builds custom software, mobile apps, cloud solutions and websites for businesses worldwide. Based in Srinagar, Kashmir, India.">
+<meta name="description" content="Websites, custom software and apps from A.T International in Srinagar, for businesses in Kashmir and abroad. Get a free consultation.">
+<link rel="canonical" href="https://atinternational.online/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="A.T International">
+<meta property="og:title" content="Web &amp; Software Development in Srinagar | A.T International">
+<meta property="og:description" content="Websites, custom software and apps from A.T International in Srinagar, for businesses in Kashmir and abroad. Get a free consultation.">
+<meta property="og:url" content="https://atinternational.online/">
+<meta property="og:image" content="https://atinternational.online/images/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A.T International logo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Web &amp; Software Development in Srinagar | A.T International">
+<meta name="twitter:description" content="Websites, custom software and apps from A.T International in Srinagar, for businesses in Kashmir and abroad. Get a free consultation.">
+<meta name="twitter:image" content="https://atinternational.online/images/og-image.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "A.T International",
+  "url": "https://atinternational.online/",
+  "logo": "https://atinternational.online/images/at-logo.png",
+  "email": "info@atinternational.online",
+  "telephone": "+91 60055 61058",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Srinagar",
+    "addressRegion": "Kashmir",
+    "addressCountry": "IN"
+  }
+}
+</script>
 
 <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
 <link rel="icon" href="images/favicon.png" type="image/x-icon">
@@ -54,7 +85,7 @@ $at_has_testimonials = count($at_testimonials) > 0;
 			<div class="main-box">
 				<div class="logo-box">
 					<div class="logo">
-												<a href="index.php" title=""><img src="images/at-logo-white.png" alt="A.T International logo" title=""></a>
+												<a href="/" title=""><img src="images/at-logo-white.png" alt="A.T International logo" title=""></a>
 					</div>
 				</div>
 
@@ -91,7 +122,7 @@ $at_has_testimonials = count($at_testimonials) > 0;
 			<!--Here Menu Will Come Automatically Via Javascript / Same Menu as in Header-->
 			<nav class="menu-box">
 				<div class="upper-box">
-					<div class="nav-logo"><a href="index.php"><img src="images/at-logo-white.png" alt="A.T International logo" title=""></a></div>
+					<div class="nav-logo"><a href="/"><img src="images/at-logo-white.png" alt="A.T International logo" title=""></a></div>
 					<div class="close-btn"><i class="icon fa fa-times"></i></div>
 				</div>
 
@@ -113,7 +144,7 @@ $at_has_testimonials = count($at_testimonials) > 0;
 				<div class="inner-container">
 					<!--Logo-->
 					<div class="logo">
-												<a href="index.php" title=""><img src="images/at-logo-white.png" alt="A.T International logo" title=""></a>
+												<a href="/" title=""><img src="images/at-logo-white.png" alt="A.T International logo" title=""></a>
 					</div>
 
 					<!--Right Col-->
@@ -147,9 +178,9 @@ $at_has_testimonials = count($at_testimonials) > 0;
 	<div class="auto-container">
 		<div class="hm-layout">
 			<div class="hm-copy">
-				<h1 class="hm-title"><span class="hm-l">Innovating</span> <span class="hm-l"><span class="hm-grad">Digital Solutions</span></span> <span class="hm-l">for Your Business</span></h1>
+				<h1 class="hm-title"><span class="hm-l">Websites,</span> <span class="hm-l"><span class="hm-grad">software and apps</span></span> <span class="hm-l">built in Srinagar</span></h1>
 				<p class="hm-tag"><span data-i="0">Code.</span> <span data-i="1">Commerce.</span> <span data-i="2">Craft.</span></p>
-				<p class="hm-sub">We turn your ideas into digital products, from custom software and mobile apps to cloud solutions and digital marketing.</p>
+				<p class="hm-sub">We turn your ideas into digital products, from custom software and mobile apps to scalable hosting and digital marketing.</p>
 				<div class="hero-actions">
 					<a href="#enquiry" class="theme-btn btn-style-one"><span class="btn-title">Get Free Consultation</span></a>
 					<a href="#services" class="theme-btn btn-style-two hvr-light"><span class="btn-title">Our Services</span></a>
@@ -197,9 +228,9 @@ $at_has_testimonials = count($at_testimonials) > 0;
 		<div class="content-column col-xl-6 col-lg-7 col-md-12 col-sm-12 wow fadeInRight" data-wow-delay="600ms"><div class="inner-column">
 			<div class="sec-title"><div class="eyebrow">Who we are</div><h2 class="text-white mt-title">One team for software, apps and cloud</h2></div>
 			<div class="content-box">
-				<div class="about-block-four ts-blt" data-ts="0"><i class="icon flaticon-business-018-startup"></i><h5 class="title">Custom software and web</h5><div class="text">Web applications and enterprise systems built around how your business works.</div></div>
-				<div class="about-block-four ts-blt" data-ts="1"><i class="icon flaticon-business-038-telephone"></i><h5 class="title">Mobile apps for iOS and Android</h5><div class="text">Native and cross-platform apps your customers can install and use every day.</div></div>
-				<div class="about-block-four ts-blt" data-ts="2"><i class="icon flaticon-business-027-world"></i><h5 class="title">Cloud solutions</h5><div class="text">Scalable infrastructure and migration on AWS, Azure and Google Cloud.</div></div>
+				<div class="about-block-four ts-blt" data-ts="0"><i class="icon flaticon-business-018-startup"></i><h3 class="title">Custom software and web</h3><div class="text">Web applications and enterprise systems built around how your business works.</div></div>
+				<div class="about-block-four ts-blt" data-ts="1"><i class="icon flaticon-business-038-telephone"></i><h3 class="title">Mobile apps for iOS and Android</h3><div class="text">Native and cross-platform apps your customers can install and use every day.</div></div>
+				<div class="about-block-four ts-blt" data-ts="2"><i class="icon flaticon-business-027-world"></i><h3 class="title">Cloud solutions</h3><div class="text">Scalable infrastructure and smooth migration, so your product grows with your business.</div></div>
 			</div>
 		</div></div>
 		<div class="image-column offset-xl-1 col-xl-5 col-lg-5 col-md-12 col-sm-12"><div class="ts-stack" id="tsStack" aria-hidden="true">
@@ -222,7 +253,7 @@ $at_has_testimonials = count($at_testimonials) > 0;
 			</ul></div>
 			<div class="btm-box"><a href="#enquiry" class="theme-btn btn-style-one btn-style-chnage"><span class="btn-title">Get a Quote</span></a></div>
 		</div></div>
-		<div class="image-column tl-col col-xl-6 col-lg-5 col-md-12 col-sm-12"><div class="tl" id="tlPath"><div class="tl-rail"><div class="tl-fill"></div></div><div class="tl-step"><div class="tl-node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="bulb-glow" cx="12" cy="9.5" r="8" stroke="#49FBDF" stroke-width="1" opacity=".3"/><path d="M12 3a6 6 0 0 0-3.5 10.9V17h7v-3.9A6 6 0 0 0 12 3z"/><path d="M9.5 20.5h5M10 18.5h4"/></svg></div><div class="tl-body"><div class="tl-num">Step 01</div><h4>Idea</h4><p>Tell us what you need. We listen first.</p></div></div><div class="tl-step"><div class="tl-node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g class="pen-wob"><path d="M4 20l1-4L16 5a2.1 2.1 0 0 1 3 3L8 19l-4 1z"/><path d="M14.5 6.5l3 3"/></g></svg></div><div class="tl-body"><div class="tl-num">Step 02</div><h4>Design</h4><p>We plan the product and design it with you.</p></div></div><div class="tl-step"><div class="tl-node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g class="gear-spin"><circle cx="12" cy="12" r="3.6"/><circle cx="12" cy="12" r="6.8"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M18.7 5.3l-2.1 2.1M7.4 16.6l-2.1 2.1"/></g></svg></div><div class="tl-body"><div class="tl-num">Step 03</div><h4>Build</h4><p>We code, test and refine until it works.</p></div></div><div class="tl-step"><div class="tl-node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g class="rocket"><path d="M12 2.5c3.2 2.2 5 5.8 5 9.5l-2 3.2H9L7 12c0-3.7 1.8-7.3 5-9.5z"/><circle cx="12" cy="9.5" r="1.6"/><path d="M7 12.5L4 16l3 1M17 12.5l3 3.5-3 1"/><path class="flame" d="M10.4 17.4L12 22l1.6-4.6z" fill="#49FBDF" stroke="#49FBDF"/></g></svg></div><div class="tl-body"><div class="tl-num">Step 04</div><h4>Launch</h4><p>It goes live, and we stay for support.</p></div></div></div></div>
+		<div class="image-column tl-col col-xl-6 col-lg-5 col-md-12 col-sm-12"><div class="tl" id="tlPath"><div class="tl-rail"><div class="tl-fill"></div></div><div class="tl-step"><div class="tl-node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="bulb-glow" cx="12" cy="9.5" r="8" stroke="#49FBDF" stroke-width="1" opacity=".3"/><path d="M12 3a6 6 0 0 0-3.5 10.9V17h7v-3.9A6 6 0 0 0 12 3z"/><path d="M9.5 20.5h5M10 18.5h4"/></svg></div><div class="tl-body"><div class="tl-num">Step 01</div><h3>Idea</h3><p>Tell us what you need. We listen first.</p></div></div><div class="tl-step"><div class="tl-node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g class="pen-wob"><path d="M4 20l1-4L16 5a2.1 2.1 0 0 1 3 3L8 19l-4 1z"/><path d="M14.5 6.5l3 3"/></g></svg></div><div class="tl-body"><div class="tl-num">Step 02</div><h3>Design</h3><p>We plan the product and design it with you.</p></div></div><div class="tl-step"><div class="tl-node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g class="gear-spin"><circle cx="12" cy="12" r="3.6"/><circle cx="12" cy="12" r="6.8"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M18.7 5.3l-2.1 2.1M7.4 16.6l-2.1 2.1"/></g></svg></div><div class="tl-body"><div class="tl-num">Step 03</div><h3>Build</h3><p>We code, test and refine until it works.</p></div></div><div class="tl-step"><div class="tl-node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g class="rocket"><path d="M12 2.5c3.2 2.2 5 5.8 5 9.5l-2 3.2H9L7 12c0-3.7 1.8-7.3 5-9.5z"/><circle cx="12" cy="9.5" r="1.6"/><path d="M7 12.5L4 16l3 1M17 12.5l3 3.5-3 1"/><path class="flame" d="M10.4 17.4L12 22l1.6-4.6z" fill="#49FBDF" stroke="#49FBDF"/></g></svg></div><div class="tl-body"><div class="tl-num">Step 04</div><h3>Launch</h3><p>It goes live, and we stay for support.</p></div></div></div></div>
 	</div></div>
 </section><section id="services" class="countries-section-4">
 	<div class="outer-box pt-0"><div class="auto-container">
@@ -231,17 +262,17 @@ $at_has_testimonials = count($at_testimonials) > 0;
 		<div class="row">
 <div class="country-block-three col-lg-6 col-md-6 col-sm-12"><div class="inner-box"><div class="content">
 <div class="flag"><a href="#enquiry" aria-hidden="true" tabindex="-1"><i class="icon flaticon-business-062-diagram"></i></a></div>
-<h4 class="title"><a href="#enquiry">Software Development</a></h4><div class="text">Custom web applications and enterprise systems built around how your business works.</div></div></div></div><div class="country-block-three col-lg-6 col-md-6 col-sm-12"><div class="inner-box"><div class="content">
+<h3 class="title"><a href="#enquiry">Software Development</a></h3><div class="text">Custom web applications and enterprise systems built around how your business works.</div></div></div></div><div class="country-block-three col-lg-6 col-md-6 col-sm-12"><div class="inner-box"><div class="content">
 <div class="flag"><a href="#enquiry" aria-hidden="true" tabindex="-1"><i class="icon flaticon-business-038-telephone"></i></a></div>
-<h4 class="title"><a href="#enquiry">Mobile App Development</a> <span class="on-request">On request</span></h4><div class="text">Native and cross-platform apps for iOS and Android.</div></div></div></div><div class="country-block-three col-lg-6 col-md-6 col-sm-12"><div class="inner-box"><div class="content">
+<h3 class="title"><a href="#enquiry">Mobile App Development</a> <span class="on-request">On request</span></h3><div class="text">Native and cross-platform apps for iOS and Android.</div></div></div></div><div class="country-block-three col-lg-6 col-md-6 col-sm-12"><div class="inner-box"><div class="content">
 <div class="flag"><a href="#enquiry" aria-hidden="true" tabindex="-1"><i class="icon flaticon-business-032-megaphone"></i></a></div>
-<h4 class="title"><a href="#enquiry">Digital Marketing</a></h4><div class="text">Data-driven strategies to grow your online presence and engagement.</div></div></div></div><div class="country-block-three col-lg-6 col-md-6 col-sm-12"><div class="inner-box"><div class="content">
+<h3 class="title"><a href="#enquiry">Digital Marketing</a></h3><div class="text">Data-driven strategies to grow your online presence and engagement.</div></div></div></div><div class="country-block-three col-lg-6 col-md-6 col-sm-12"><div class="inner-box"><div class="content">
 <div class="flag"><a href="#enquiry" aria-hidden="true" tabindex="-1"><i class="icon flaticon-business-016-world"></i></a></div>
-<h4 class="title"><a href="#enquiry">Cloud Solutions</a> <span class="on-request">On request</span></h4><div class="text">Scalable infrastructure and migration for AWS, Azure and Google Cloud.</div></div></div></div><div class="country-block-three col-lg-6 col-md-6 col-sm-12"><div class="inner-box"><div class="content">
+<h3 class="title"><a href="#enquiry">Cloud Solutions</a> <span class="on-request">On request</span></h3><div class="text">Scalable infrastructure and migration for AWS, Azure and Google Cloud.</div></div></div></div><div class="country-block-three col-lg-6 col-md-6 col-sm-12"><div class="inner-box"><div class="content">
 <div class="flag"><a href="#enquiry" aria-hidden="true" tabindex="-1"><i class="icon flaticon-business-026-pencil"></i></a></div>
-<h4 class="title"><a href="#enquiry">Web Design</a></h4><div class="text">Responsive websites designed to turn visitors into customers.</div></div></div></div><div class="country-block-three col-lg-6 col-md-6 col-sm-12"><div class="inner-box"><div class="content">
+<h3 class="title"><a href="#enquiry">Web Design</a></h3><div class="text">Responsive websites designed to turn visitors into customers.</div></div></div></div><div class="country-block-three col-lg-6 col-md-6 col-sm-12"><div class="inner-box"><div class="content">
 <div class="flag"><a href="#enquiry" aria-hidden="true" tabindex="-1"><i class="icon flaticon-business-036-idea"></i></a></div>
-<h4 class="title"><a href="#enquiry">IT Consulting</a></h4><div class="text">Technology guidance to support your decisions and streamline operations.</div></div></div></div>
+<h3 class="title"><a href="#enquiry">IT Consulting</a></h3><div class="text">Technology guidance to support your decisions and streamline operations.</div></div></div></div>
 		</div>
 	</div></div>
 </section><section id="portfolio" class="countries-section-4 portfolio-section">
@@ -251,19 +282,19 @@ $at_has_testimonials = count($at_testimonials) > 0;
 		<div class="row">
 <div class="col-lg-4 col-md-6 col-sm-12"><a class="port-card" href="https://www.smdsummit2026.in/" target="_blank" rel="noopener">
 <div class="port-thumb"><img src="images/portfolio/smd-summit.jpg" alt="Screenshot of the SMD Summit 2026 website" loading="lazy"></div>
-<div class="port-body"><div class="port-tag">Event website</div><h4 class="port-title">SMD Summit 2026</h4><div class="port-desc">Sustainable Mountain Development Summit, Srinagar</div><div class="port-link">View project <i class="fa fa-arrow-right"></i></div></div></a></div><div class="col-lg-4 col-md-6 col-sm-12"><a class="port-card" href="https://digitalfinds.live/" target="_blank" rel="noopener">
+<div class="port-body"><div class="port-tag">Event website</div><h3 class="port-title">SMD Summit 2026</h3><div class="port-desc">Sustainable Mountain Development Summit, Srinagar</div><div class="port-link">View project <i class="fa fa-arrow-right"></i></div></div></a></div><div class="col-lg-4 col-md-6 col-sm-12"><a class="port-card" href="https://digitalfinds.live/" target="_blank" rel="noopener">
 <div class="port-thumb"><img src="images/portfolio/digitalfinds.jpg" alt="Screenshot of the DigitalFinds Store website" loading="lazy"></div>
-<div class="port-body"><div class="port-tag">Digital products store</div><h4 class="port-title">DigitalFinds Store</h4><div class="port-desc">Printable planner templates with instant PDF download</div><div class="port-link">View project <i class="fa fa-arrow-right"></i></div></div></a></div><div class="col-lg-4 col-md-6 col-sm-12"><a class="port-card" href="https://digitalfinds.website/" target="_blank" rel="noopener">
+<div class="port-body"><div class="port-tag">Digital products store</div><h3 class="port-title">DigitalFinds Store</h3><div class="port-desc">Printable planner templates with instant PDF download</div><div class="port-link">View project <i class="fa fa-arrow-right"></i></div></div></a></div><div class="col-lg-4 col-md-6 col-sm-12"><a class="port-card" href="https://digitalfinds.website/" target="_blank" rel="noopener">
 <div class="port-thumb"><img src="images/portfolio/digitalfinds2.jpg" alt="Screenshot of the DigitalFinds Guide website" loading="lazy"></div>
-<div class="port-body"><div class="port-tag">Content &amp; affiliate</div><h4 class="port-title">DigitalFinds Guide</h4><div class="port-desc">Reviewed courses, exam prep, tools and books</div><div class="port-link">View project <i class="fa fa-arrow-right"></i></div></div></a></div><div class="col-lg-4 col-md-6 col-sm-12"><a class="port-card" href="https://shopyfair.in/" target="_blank" rel="noopener">
+<div class="port-body"><div class="port-tag">Content &amp; affiliate</div><h3 class="port-title">DigitalFinds Guide</h3><div class="port-desc">Reviewed courses, exam prep, tools and books</div><div class="port-link">View project <i class="fa fa-arrow-right"></i></div></div></a></div><div class="col-lg-4 col-md-6 col-sm-12"><a class="port-card" href="https://shopyfair.in/" target="_blank" rel="noopener">
 <div class="port-thumb"><img src="images/portfolio/shopyfair.jpg" alt="Screenshot of the ShopyFair website" loading="lazy"></div>
-<div class="port-body"><div class="port-tag">E-commerce</div><h4 class="port-title">ShopyFair</h4><div class="port-desc">Cash-on-delivery store for Islamic essentials</div><div class="port-link">View project <i class="fa fa-arrow-right"></i></div></div></a></div><div class="col-lg-4 col-md-6 col-sm-12"><a class="port-card" href="https://shopyfair.co.in/" target="_blank" rel="noopener">
+<div class="port-body"><div class="port-tag">E-commerce</div><h3 class="port-title">ShopyFair</h3><div class="port-desc">Cash-on-delivery store for Islamic essentials</div><div class="port-link">View project <i class="fa fa-arrow-right"></i></div></div></a></div><div class="col-lg-4 col-md-6 col-sm-12"><a class="port-card" href="https://shopyfair.co.in/" target="_blank" rel="noopener">
 <div class="port-thumb"><img src="images/portfolio/shopyfair-foods.jpg" alt="Screenshot of the ShopyFair Foods website" loading="lazy"></div>
-<div class="port-body"><div class="port-tag">E-commerce</div><h4 class="port-title">ShopyFair Foods</h4><div class="port-desc">Honey, saffron, spices and dry fruits</div><div class="port-link">View project <i class="fa fa-arrow-right"></i></div></div></a></div><div class="col-lg-4 col-md-6 col-sm-12"><a class="port-card" href="https://hiringbot.online/" target="_blank" rel="noopener">
+<div class="port-body"><div class="port-tag">E-commerce</div><h3 class="port-title">ShopyFair Foods</h3><div class="port-desc">Honey, saffron, spices and dry fruits</div><div class="port-link">View project <i class="fa fa-arrow-right"></i></div></div></a></div><div class="col-lg-4 col-md-6 col-sm-12"><a class="port-card" href="https://hiringbot.online/" target="_blank" rel="noopener">
 <div class="port-thumb"><img src="images/portfolio/hiringbot-city.jpg" alt="A hand holding a laptop showing the HiringBot website over a city skyline" loading="lazy"></div>
-<div class="port-body"><div class="port-tag">AI SaaS</div><h4 class="port-title">HiringBot</h4><div class="port-desc">AI-powered resume and job-application tool</div><div class="port-link">View project <i class="fa fa-arrow-right"></i></div></div></a></div><div class="col-lg-4 offset-lg-4 col-md-6 offset-md-3 col-sm-12"><a class="port-card" href="https://mulchsoilgravel.online/" target="_blank" rel="noopener">
+<div class="port-body"><div class="port-tag">AI SaaS</div><h3 class="port-title">HiringBot</h3><div class="port-desc">AI-powered resume and job-application tool</div><div class="port-link">View project <i class="fa fa-arrow-right"></i></div></div></a></div><div class="col-lg-4 offset-lg-4 col-md-6 offset-md-3 col-sm-12"><a class="port-card" href="https://mulchsoilgravel.online/" target="_blank" rel="noopener">
 <div class="port-thumb"><img src="images/portfolio/mulchsoilgravel.jpg" alt="Mulch, Soil and Gravel Calculator website shown on a tablet" loading="lazy"></div>
-<div class="port-body"><div class="port-tag">Web tool</div><h4 class="port-title">Mulch &amp; Soil Calculator</h4><div class="port-desc">Calculate how much mulch, soil or gravel your project needs</div><div class="port-link">View project <i class="fa fa-arrow-right"></i></div></div></a></div>
+<div class="port-body"><div class="port-tag">Web tool</div><h3 class="port-title">Mulch &amp; Soil Calculator</h3><div class="port-desc">Calculate how much mulch, soil or gravel your project needs</div><div class="port-link">View project <i class="fa fa-arrow-right"></i></div></div></a></div>
 		</div>
 	</div></div>
 </section><?php if ($at_has_testimonials) { ?><section id="clients" class="countries-section-4 clients-section">
