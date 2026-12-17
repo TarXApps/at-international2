@@ -25,3 +25,10 @@
 .team-body h3{font-family:"Outfit",sans-serif;font-size:24px;font-weight:600;color:#fff;margin:0 0 6px}
 .team-role{font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:#7FAEFF;margin-bottom:12px}
 .team-body p{color:#D5D8FF;font-size:16px;line-height:1.65;margin:0}
+/* case study facts (Work page) */
+.case-facts{margin:0;padding:8px 0}
+.case-facts dt{font-family:"Outfit",sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:#7FAEFF;margin:18px 0 6px}
+.case-facts dt:first-child{margin-top:0}
+.case-facts dd{margin:0;color:#D5D8FF;font-size:16px;line-height:1.65}
+.svc-lead a{color:#7FAEFF;text-decoration:underline}
+.team-role{text-transform:none;letter-spacing:.01em;font-size:14px;line-height:1.5}

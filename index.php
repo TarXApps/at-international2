@@ -98,6 +98,7 @@ $at_has_testimonials = count($at_testimonials) > 0;
     <li><a href="/about/">About</a></li>
     <li><a href="#services">Services</a></li>
     <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="/work/">Work</a></li>
     <?php if ($at_has_testimonials) { ?><li><a href="#clients">Clients</a></li><?php } ?>
     <li><a href="#faq">FAQ</a></li>
     <li><a href="#enquiry">Contact</a></li>
@@ -222,7 +223,7 @@ $at_has_testimonials = count($at_testimonials) > 0;
 	<div class="stat"><b>7</b><span>Projects in our portfolio</span></div>
 	<div class="stat"><b>6</b><span>Products of our own</span></div>
 	<div class="stat"><b>3</b><span>Countries served</span></div>
-	<div class="stat"><b>2025</b><span>Year founded</span></div>
+	<div class="stat"><b>2017</b><span>Year founded</span></div>
 </div></div></section><section id="about" class="about-section-app-4">
 	<div class="auto-container"><div class="row">
 		<div class="content-column col-xl-6 col-lg-7 col-md-12 col-sm-12 wow fadeInRight" data-wow-delay="600ms"><div class="inner-column">
