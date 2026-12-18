@@ -10,7 +10,7 @@ $at_has_testimonials = count($at_testimonials) > 0;
 <html  lang="en">
 <head>
 <meta charset="utf-8">
-<title>Web &amp; Software Development in Srinagar | A.T International</title>
+<title>Web &amp; Software Development | A.T International</title>
 
 <!-- Stylesheets -->
 <link href="css/bootstrap.min.css" rel="stylesheet">
@@ -28,20 +28,20 @@ $at_has_testimonials = count($at_testimonials) > 0;
 <link href="css/revamp.css" rel="stylesheet">
 <link href="css/chatbot.css" rel="stylesheet">
 <script>if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("hm-pre");setTimeout(function(){document.documentElement.classList.remove("hm-pre")},6000)}</script>
-<meta name="description" content="Websites, custom software and apps from A.T International in Srinagar, for businesses in Kashmir and abroad. Get a free consultation.">
+<meta name="description" content="Websites, custom software and apps from A.T International, for businesses in Kashmir and abroad. Get a free consultation.">
 <link rel="canonical" href="https://atinternational.online/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="A.T International">
-<meta property="og:title" content="Web &amp; Software Development in Srinagar | A.T International">
-<meta property="og:description" content="Websites, custom software and apps from A.T International in Srinagar, for businesses in Kashmir and abroad. Get a free consultation.">
+<meta property="og:title" content="Web &amp; Software Development | A.T International">
+<meta property="og:description" content="Websites, custom software and apps from A.T International, for businesses in Kashmir and abroad. Get a free consultation.">
 <meta property="og:url" content="https://atinternational.online/">
 <meta property="og:image" content="https://atinternational.online/images/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="A.T International: websites, software and apps">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Web &amp; Software Development in Srinagar | A.T International">
-<meta name="twitter:description" content="Websites, custom software and apps from A.T International in Srinagar, for businesses in Kashmir and abroad. Get a free consultation.">
+<meta name="twitter:title" content="Web &amp; Software Development | A.T International">
+<meta name="twitter:description" content="Websites, custom software and apps from A.T International, for businesses in Kashmir and abroad. Get a free consultation.">
 <meta name="twitter:image" content="https://atinternational.online/images/og-image.png">
 <script type="application/ld+json">
 {
@@ -245,7 +245,7 @@ $at_has_testimonials = count($at_testimonials) > 0;
 </section><section class="about-section-app-4 pt-0">
 	<div class="auto-container"><div class="row">
 		<div class="content-column col-xl-6 col-lg-7 col-md-12 col-sm-12 order-2 wow fadeInRight" data-wow-delay="600ms"><div class="inner-column">
-			<div class="sec-title"><div class="eyebrow">Srinagar, Kashmir &middot; Serving the USA, Saudi Arabia and Oman</div><h2 class="text-white mt-title">Your idea, delivered by one team</h2>
+			<div class="sec-title"><div class="eyebrow">Serving the USA, Saudi Arabia and Oman</div><h2 class="text-white mt-title">Your idea, delivered by one team</h2>
 			<div class="text text-white">A.T International is a digital solutions company. We work with businesses in the USA, Saudi Arabia and Oman to plan, design, build and grow their digital products.</div></div>
 			<div class="content-box"><ul class="list-style-three">
 				<li>Websites designed to turn visitors into customers</li>
@@ -347,7 +347,7 @@ $at_has_testimonials = count($at_testimonials) > 0;
 		<div class="widgets-section"><div class="auto-container"><div class="row">
 			<div class="footer-column col-xl-4 col-lg-12 col-md-6 col-sm-12"><div class="footer-widget about-widget">
 				<div class="logo"><a href="#home"><img src="images/at-logo-white.png" alt="A.T International"></a></div>
-				<div class="text">Innovating digital solutions for your business. Software, mobile apps, cloud, web design and digital marketing from Srinagar, Kashmir.</div>
+				<div class="text">Innovating digital solutions for your business. Software, mobile apps, cloud, web design and digital marketing.</div>
 			</div></div>
 			<div class="footer-column col-xl-2 col-lg-4 col-md-6 col-sm-12"><div class="footer-widget"><h3 class="widget-title">Company</h3>
 				<ul class="user-links"><li><a href="/about/">About Us</a></li><?php if ($at_has_testimonials) { ?><li><a href="#clients">Clients</a></li><?php } ?><li><a href="#faq">FAQ</a></li><li><a href="feedback.html">Share Feedback</a></li><li><a href="#enquiry">Contact</a></li><li><a href="privacy-policy.html">Privacy Policy</a></li></ul>
