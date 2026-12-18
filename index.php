@@ -38,7 +38,7 @@ $at_has_testimonials = count($at_testimonials) > 0;
 <meta property="og:image" content="https://atinternational.online/images/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="A.T International: websites, software and apps built in Srinagar">
+<meta property="og:image:alt" content="A.T International: websites, software and apps">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Web &amp; Software Development in Srinagar | A.T International">
 <meta name="twitter:description" content="Websites, custom software and apps from A.T International in Srinagar, for businesses in Kashmir and abroad. Get a free consultation.">
