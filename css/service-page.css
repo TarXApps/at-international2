@@ -36,3 +36,4 @@
 .team-card{text-align:center}
 .team-photo{width:140px;height:180px;aspect-ratio:auto;margin:30px auto 0;border-radius:12px}
 .team-body{padding:22px 26px 28px}
+.team-card{width:100%;max-width:340px;margin-left:auto;margin-right:auto;height:auto}
